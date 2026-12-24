@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.geojson text eol=lf
+*.wav binary
+*.png binary
+*.jpg binary
+*.ttf binary

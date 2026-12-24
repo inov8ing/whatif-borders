@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+
+# Generated files and local output
+assets/maps/ne_relief_merc_*.jpg
+voice_samples/
+*.tmp

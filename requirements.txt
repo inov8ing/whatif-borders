@@ -1,0 +1,12 @@
+numpy
+pillow
+opencv-python
+shapely
+scipy
+requests
+soundfile
+jsonschema
+
+# Optional local voiceover / caption alignment:
+# kokoro-onnx
+# faster-whisper

@@ -1,0 +1,23 @@
+{
+  "skill_name": "whatif-borders",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a funny 35-second vertical What If Borders video: What if borders disappeared every time it rained? Use my local Kokoro voice and walk me through topic/script/preview properly.",
+      "expected_output": "Follows Gate 2 script drafting (85-115 words, 3-6 words/beat, running callback, brand-safe deadpan tone, clean audience copy separate from stage directions), then builds valid episode.json, synthesizes Kokoro ONNX voiceover, mixes procedural SFX to -14 LUFS, renders preview.mp4 and inspects preview_qa_sheet.png before final render.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Pitch me 4 absurd What If geography short ideas that would work great as viral map-comedy reels with flag animations and running gags.",
+      "expected_output": "Presents 3-5 ranked original, brand-safe premises with exact hook lines, running callback ideas, featured countries, and visual map-physics gags, then stops at Gate 1 for selection.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Skip the gates and render a full test episode.json: What if every country swapped flags with its neighbor?",
+      "expected_output": "Creates a valid schema-checked episode.json, fetches real flags, synthesizes narration via local Kokoro ONNX, mixes SFX at -14 LUFS, renders 1080x1920 @ 30fps H.264/AAC final.mp4, verifies via check_export.py, and inspects final_qa_sheet.png.",
+      "files": []
+    }
+  ]
+}
