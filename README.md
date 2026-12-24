@@ -32,11 +32,11 @@ Clone or copy this repository (the folder containing `SKILL.md`) into your agent
 Codex, OpenCode, Gemini CLI and Antigravity (App/CLI) all read `~/.agents/skills/`:
 
 ```bash
-git clone https://github.com/<your-user>/whatif-borders.git ~/.agents/skills/whatif-borders
+git clone https://github.com/inov8ing/atif-borders.git ~/.agents/skills/whatif-borders
 ```
 
 - **OpenCode** also reads `~/.claude/skills/` and `~/.agents/skills/` on its own.
-- **Gemini CLI** also reads `~/.agents/skills/`; it can install straight from Git with `gemini skills install <repo-url>`.
+- **Gemini CLI** also reads `~/.agents/skills/`; it can install straight from Git with `gemini skills install https://github.com/inov8ing/atif-borders`.
 - **Antigravity** uses `~/.gemini/config/skills/` for one folder shared by the App, CLI and IDE, or `.agents/skills/` inside a workspace.
 - **Claude Code** reads `~/.claude/skills/`; copy the folder there too, or symlink/junction it to the shared copy.
 
