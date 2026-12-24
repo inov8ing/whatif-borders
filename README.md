@@ -2,7 +2,15 @@
 
 An open **Agent Skill** for making 30–45 second vertical **“What If” geopolitical border-comedy shorts**: shaded-relief maps, flags clipped to real borders, annexation and explosion physics, flag-ring emoji avatars, word-highlighted captions, procedural sound effects, and local Kokoro voiceover.
 
-Works with **Claude Code, OpenAI Codex, OpenCode, Gemini CLI, and Google Antigravity** (App, CLI and IDE). Inspired by the format of [@whatifborders](https://www.youtube.com/@whatifborders); independent and not affiliated with that channel.
+Works with **Claude Code, OpenAI Codex, OpenCode, Gemini CLI, and Google Antigravity** (App, CLI and IDE). Inspired by the format of [@whatifborders on TikTok](https://www.tiktok.com/@whatifborders) and [YouTube](https://www.youtube.com/@whatifborders); independent and not affiliated with that channel.
+
+## Proof the format works
+
+![TikTok profile of @whatifborders showing 32.2K followers, 1.3M likes, and recent videos at 2.2M, 1.6M, 591.2K, 359.3K, 296.4K, 266.9K and 81.3K views](docs/inspiration-whatifborders-tiktok.png)
+
+The original [@whatifborders on TikTok](https://www.tiktok.com/@whatifborders) (screenshot, December 2026) has **32.2K followers** and **1.3M likes**, with recent videos at **2.2M**, **1.6M**, **591.2K**, **359.3K**, **296.4K**, **266.9K** and **81.3K** views.
+
+Those videos are the original creator’s work, not output of this skill — they are proof that the deadpan “What If” map-comedy format travels. This repository is the open toolchain for making your own original episodes in that format.
 
 ## What it makes
 
@@ -14,6 +22,18 @@ Works with **Claude Code, OpenAI Codex, OpenCode, Gemini CLI, and Google Antigra
 - **Local voice, no API keys:** Kokoro ONNX narration with a configurable comedic pitch arc, or bring your own supplied WAV
 - **Original procedural SFX:** 20 synthesized cues mixed under the narration with quiet comedic pockets
 - **Review gates:** topic → script → preview → final, plus export QA (`final_qa.json`, contact sheet)
+
+### What one episode produces
+
+Every approved episode is a self-contained project folder:
+
+| File | What it is |
+| --- | --- |
+| `episode.json` | Declarative scene: spoken beats, map camera, country flag states, avatars, props, FX and SFX cues |
+| `narration.wav` + `narration.timing.json` | Local Kokoro voiceover plus beat-exact timings and word-level caption spans |
+| `master_audio.wav` | Narration + procedural SFX, two-pass mastered to **-14 LUFS** / -1 dBTP |
+| `preview.mp4` + `preview_qa_sheet.png` + `preview_qa.json` | 540×960 draft, 20-frame contact sheet for visual review, technical QA report |
+| `final.mp4` + `final_qa_sheet.png` + `final_qa.json` | 1080×1920 @ 30 fps H.264/AAC master and its verified export QA report |
 
 ## Install
 
@@ -108,6 +128,8 @@ whatif-borders/
 ├── README.md
 ├── LICENSE                      # MIT (code and docs)
 ├── requirements.txt
+├── docs/
+│   └── inspiration-whatifborders-tiktok.png  # Screenshot of the original profile (inspiration proof)
 ├── scripts/
 │   ├── doctor.py                # Environment readiness audit
 │   ├── validate_episode.py      # Schema + borders + SFX + pacing checks
@@ -145,7 +167,7 @@ Full details are in [`assets/maps/ATTRIBUTION.md`](assets/maps/ATTRIBUTION.md).
 
 ## Credits and disclaimer
 
-Built as an original Agent Skill inspired by the **@whatifborders** “What If” border-comedy format. It is not affiliated with, sponsored by or endorsed by @whatifborders. No videos, images, audio, voices, scripts or other media from that channel are bundled or downloaded by this repository; the look and sound are recreated procedurally from public-domain assets and original code.
+Built as an original Agent Skill inspired by the **@whatifborders** “What If” border-comedy format. It is not affiliated with, sponsored by or endorsed by @whatifborders. No videos, audio, voices, scripts or other media from that channel are bundled or downloaded by this repository; the only reference is the screenshot of the public profile in `docs/`, and the look and sound are recreated procedurally from public-domain assets and original code.
 
 Humor guardrails live in [`references/script-formula.md`](references/script-formula.md): the format targets clever, absurd, brand-safe geography jokes and rules out slurs, hateful caricatures, real-world tragedies, graphic violence and extremist imagery.
 
