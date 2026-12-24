@@ -17,7 +17,7 @@ Clone or copy the entire `whatif-borders/` folder (the folder containing `SKILL.
 Notes:
 - **Shared install:** Codex, OpenCode, Gemini CLI and Antigravity (App/CLI) all read `~/.agents/skills/`. Put one copy in `~/.agents/skills/whatif-borders/` and those agents share it.
 - **OpenCode** also scans `~/.claude/skills/` and `~/.agents/skills/` automatically.
-- **Gemini CLI** also reads `~/.agents/skills/`; workspace skills (`.gemini/skills/` or `.agents/skills/`) load only when the workspace is trusted. `gemini skills install https://github.com/inov8ing/atif-borders` can install from Git.
+- **Gemini CLI** also reads `~/.agents/skills/`; workspace skills (`.gemini/skills/` or `.agents/skills/`) load only when the workspace is trusted. `gemini skills install https://github.com/inov8ing/whatif-borders` can install from Git.
 - **Antigravity** App, CLI and IDE share `~/.gemini/config/skills/`. Its CLI additionally reads `~/.gemini/skills/` and `~/.gemini/antigravity-cli/skills/`, which the App does not read.
 - **Claude Code** reads `~/.claude/skills/` and `<project>/.claude/skills/`. Copy the folder there or link it to the shared `~/.agents/skills/` copy (symlink, or a directory junction on Windows).
 - **Other agents:** Place anywhere readable by the agent and point the prompt at `whatif-borders/SKILL.md`.
